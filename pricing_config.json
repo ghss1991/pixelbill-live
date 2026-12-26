@@ -1,0 +1,24 @@
+{
+  "updatedAt": "2026-12-26T05:35:06.559Z",
+  "remotePricingUrl": "",
+  "rates": {
+    "1M": 799,
+    "3M": 699,
+    "6M": 599,
+    "1YR": 499
+  },
+  "offer": {
+    "enabled": false,
+    "name": "Christms Offer",
+    "discountType": "percent",
+    "discountPct": 15,
+    "customPrices": {
+      "1M": 699,
+      "3M": 599,
+      "6M": 499,
+      "1YR": 399
+    },
+    "startDate": "2026-12-26",
+    "endDate": "2027-01-01"
+  }
+}
