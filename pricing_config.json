@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:12:48.524Z",
+  "updatedAt": "2026-12-26T12:24:29.683Z",
   "remotePricingUrl": "https://raw.githubusercontent.com/ghss1991/pixelbill-live/refs/heads/main/pricing_config.json",
   "rates": {
     "1M": 899,
@@ -8,10 +8,10 @@
     "1YR": 599
   },
   "offer": {
-    "enabled": false,
-    "name": "NEW TEST OFFER",
+    "enabled": true,
+    "name": "FOR BLUEBERRY GAMING",
     "discountType": "percent",
-    "discountPct": 15,
+    "discountPct": 20,
     "customPrices": {
       "1M": 699,
       "3M": 599,
@@ -19,6 +19,6 @@
       "1YR": 399
     },
     "startDate": "2026-12-26",
-    "endDate": "2026-12-30"
+    "endDate": "2026-12-26"
   }
 }
