@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-26T11:17:28.637Z",
+  "updatedAt": "2026-12-26T12:12:48.524Z",
   "remotePricingUrl": "https://raw.githubusercontent.com/ghss1991/pixelbill-live/refs/heads/main/pricing_config.json",
   "rates": {
-    "1M": 799,
-    "3M": 699,
-    "6M": 599,
-    "1YR": 499
+    "1M": 899,
+    "3M": 799,
+    "6M": 699,
+    "1YR": 599
   },
   "offer": {
     "enabled": false,
