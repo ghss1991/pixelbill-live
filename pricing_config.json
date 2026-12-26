@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:52:14.369Z",
+  "updatedAt": "2026-12-26T11:17:28.637Z",
   "remotePricingUrl": "https://raw.githubusercontent.com/ghss1991/pixelbill-live/refs/heads/main/pricing_config.json",
   "rates": {
     "1M": 799,
@@ -8,7 +8,7 @@
     "1YR": 499
   },
   "offer": {
-    "enabled": true,
+    "enabled": false,
     "name": "NEW TEST OFFER",
     "discountType": "percent",
     "discountPct": 15,
