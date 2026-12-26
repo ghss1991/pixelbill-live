@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T05:35:06.559Z",
-  "remotePricingUrl": "",
+  "updatedAt": "2026-12-26T05:48:28.326Z",
+  "remotePricingUrl": "https://raw.githubusercontent.com/ghss1991/pixelbill-live/refs/heads/main/pricing_config.json",
   "rates": {
     "1M": 799,
     "3M": 699,
@@ -8,10 +8,10 @@
     "1YR": 499
   },
   "offer": {
-    "enabled": false,
-    "name": "Christms Offer",
+    "enabled": true,
+    "name": "Test Offer",
     "discountType": "percent",
-    "discountPct": 15,
+    "discountPct": 20,
     "customPrices": {
       "1M": 699,
       "3M": 599,
@@ -19,6 +19,6 @@
       "1YR": 399
     },
     "startDate": "2026-12-26",
-    "endDate": "2027-01-01"
+    "endDate": "2026-12-30"
   }
 }
